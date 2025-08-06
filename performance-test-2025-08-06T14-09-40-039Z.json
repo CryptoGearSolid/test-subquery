@@ -1,0 +1,514 @@
+{
+  "timestamp": "2025-08-06T14:09:40.039Z",
+  "summary": {
+    "totalRequests": 100,
+    "successfulRequests": 100,
+    "failedRequests": 0,
+    "successRate": 100,
+    "avgResponseTime": 1002.54,
+    "minResponseTime": 175,
+    "maxResponseTime": 10224
+  },
+  "results": [
+    {
+      "success": true,
+      "responseTime": 271,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 220,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 205,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 374,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 237,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 189,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 712,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 413,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 250,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 253,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 436,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 208,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 232,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 252,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 277,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 467,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 244,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1337,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 257,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 528,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 256,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1161,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1293,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 205,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1315,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 245,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1110,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 258,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1088,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 461,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 471,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 3301,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 239,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1550,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 199,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 414,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 482,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1011,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 952,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 254,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2975,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 294,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 248,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 489,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 242,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 821,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2098,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 969,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 256,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 501,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 215,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2172,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 227,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 288,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 325,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1629,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2194,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 467,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 175,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 602,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 246,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 747,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2841,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 184,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 10224,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1477,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 271,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2792,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 199,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 331,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 3014,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 190,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 207,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 177,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 4943,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 253,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 244,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 290,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 702,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1452,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2487,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 254,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 226,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 610,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 297,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 240,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 473,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 6866,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 846,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 356,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 4989,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 816,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 201,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1222,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 215,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 2938,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 227,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 185,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 3469,
+      "status": 200
+    },
+    {
+      "success": true,
+      "responseTime": 1739,
+      "status": 200
+    }
+  ]
+}

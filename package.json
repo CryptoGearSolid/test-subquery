@@ -1,0 +1,15 @@
+{
+  "name": "subquery-performance-test",
+  "version": "1.0.0",
+  "description": "Performance testing script for SubQuery endpoint",
+  "main": "performance-test.js",
+  "scripts": {
+    "test": "node performance-test.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  },
+  "keywords": ["performance", "testing", "subquery"],
+  "author": "",
+  "license": "MIT"
+} 
